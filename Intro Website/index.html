@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Krishna – Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Home"><span>A</span>Krishna</a>
+    <div class="tools">
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to dark mode">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Hi, I’m Krishna.<br>I build <span class="hl">web apps</span> end to end.</h1>
+    <p class="tag">Full stack developer who turns messy ideas into fast, reliable products.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my work</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="photo" role="img" aria-label="Portrait placeholder – replace with your photo">
+        <svg viewBox="0 0 200 220" aria-hidden="true">
+          <circle cx="100" cy="82" r="42" fill="#FFD9B8"/>
+          <path d="M56 78c2-34 28-50 52-46 26 4 38 26 36 46-10-16-24-24-46-24-18 0-32 8-42 24z" fill="#101B33"/>
+          <path d="M20 220c4-50 36-76 80-76s76 26 80 76z" fill="#101B33"/>
+          <circle cx="86" cy="86" r="3.5" fill="#101B33"/><circle cx="114" cy="86" r="3.5" fill="#101B33"/>
+          <path d="M88 104q12 9 24 0" stroke="#101B33" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div>
+        <h2>About me</h2>
+        <p>I’m a full stack developer with 1 years of experience designing, building and shipping web products. I like clean code, clear interfaces and tools that people actually enjoy using.</p>
+        <p>I’ve worked with startups and small teams on dashboards, e-commerce stores and internal tools, owning everything from the database to the last pixel on screen.</p>
+        <ul class="facts">
+          <li><strong>1+</strong><span>Years of experience</span></li>
+          <li><strong>5</strong><span>Projects shipped</span></li>
+          <li><strong>12</strong><span>Happy clients</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Frontend</h3><ul class="chips"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>React</li><li>Tailwind</li></ul></div>
+        <div><h3>Backend</h3><ul class="chips"><li>Node.js</li><li>Express</li><li>Python</li><li>REST APIs</li></ul></div>
+        <div><h3>Data and tools</h3><ul class="chips"><li>PostgreSQL</li><li>MongoDB</li><li>Git</li><li>Docker</li><li>Figma</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <div class="thumb t1" role="img" aria-label="TaskFlow project preview">TaskFlow</div>
+          <div class="body">
+            <h3>TaskFlow</h3>
+            <p>A team task board with drag-and-drop, comments and real-time updates.</p>
+            <a class="link" href="#">View project</a>
+            <ul class="chips"><li>React</li><li>Node.js</li><li>MongoDB</li></ul>
+          </div>
+        </article>
+        <article class="project">
+          <div class="thumb t2" role="img" aria-label="ShopLane project preview">ShopLane</div>
+          <div class="body">
+            <h3>ShopLane</h3>
+            <p>An online store with cart, secure checkout and an admin panel for inventory.</p>
+            <a class="link" href="#">View project</a>
+            <ul class="chips"><li>Next.js</li><li>Stripe</li><li>PostgreSQL</li></ul>
+          </div>
+        </article>
+        <article class="project">
+          <div class="thumb t3" role="img" aria-label="WeatherNow project preview">WeatherNow</div>
+          <div class="body">
+            <h3>WeatherNow</h3>
+            <p>A fast, installable weather app with hourly forecasts and saved cities.</p>
+            <a class="link" href="#">View project</a>
+            <ul class="chips"><li>JavaScript</li><li>REST API</li><li>CSS</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="wrap">
+      <h2>Resume</h2>
+      <div class="resume">
+        <p>Want the full story? Download my resume for work history, education and certifications.</p>
+        <a class="btn primary" href="resume.pdf" download>Download resume (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <dl class="contact">
+          <div><dt>Email</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+910000000000">+91 00000 00000</a></dd></div>
+          <div><dt>Location</dt><dd>Mathura, India</dd></div>
+        </dl>
+        <!-- Replace YOUR_FORM_ID with your Formspree form ID (formspree.io) -->
+        <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="email">Your email</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message" required></textarea></div>
+          <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn primary" type="submit">Send message</button>
+          <p class="form-note">I usually reply within two days.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Aarav Sharma. All rights reserved.</span>
+    <span><a href="https://github.com/krishna-coder3">GitHub</a><a href="https://www.linkedin.com/in/krishna-rajput-80780431b/">LinkedIn</a><a href="#">Back to top</a></span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
