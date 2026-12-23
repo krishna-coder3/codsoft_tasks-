@@ -1,0 +1,151 @@
+/* ---------- 1. Design tokens (change colours here) ---------- */
+:root {
+  --cream: #FFF6E9;
+  --paper: #FFFFFF;
+  --espresso: #2A1B14;
+  --muted: #6B5A50;
+  --terracotta: #D9582B;
+  --terracotta-dark: #B84620;
+  --sand: #F3E6D3;
+  --line: #E6D8C5;
+  --radius: 16px;
+  --space: clamp(3rem, 7vw, 5.5rem);
+}
+
+/* ---------- 2. Reset: stops padding from causing overlap ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 4.5rem; }
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--espresso);
+  font: 400 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+img, svg { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+h1, h2, h3, h4, p { margin: 0; }
+:focus-visible { outline: 3px solid var(--terracotta); outline-offset: 3px; }
+
+/* ---------- 3. Layout helpers ---------- */
+.container { width: min(1100px, 100% - 2.5rem); margin-inline: auto; }
+.narrow { max-width: 720px; }
+.section { padding-block: var(--space); }
+.section.alt { background: var(--sand); }
+h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; letter-spacing: -0.02em; }
+.section-sub { color: var(--muted); margin-top: .5rem; }
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+/* ---------- 4. Buttons ---------- */
+.btn {
+  display: inline-block;
+  padding: .85rem 1.6rem;
+  border-radius: 999px;
+  background: var(--terracotta);
+  border: 2px solid var(--terracotta);
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  transition: background .15s, transform .15s;
+}
+.btn:hover { background: var(--terracotta-dark); border-color: var(--terracotta-dark); transform: translateY(-2px); }
+.btn-ghost { background: transparent; color: var(--espresso); border-color: var(--espresso); }
+.btn-ghost:hover { background: var(--espresso); border-color: var(--espresso); color: var(--cream); }
+.btn-small { padding: .55rem 1.1rem; font-size: .95rem; }
+.btn-light { background: var(--cream); border-color: var(--cream); color: var(--espresso); }
+.btn-light:hover { background: #fff; border-color: #fff; }
+.btn-row { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.75rem; }
+
+/* ---------- 5. Header ---------- */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .85rem; }
+.logo { font-weight: 800; font-size: 1.35rem; text-decoration: none; letter-spacing: -0.03em; }
+.logo span { color: var(--terracotta); }
+.nav-list { display: flex; gap: 1.5rem; }
+.nav-list a { text-decoration: none; color: var(--muted); font-weight: 500; }
+.nav-list a:hover { color: var(--espresso); }
+
+/* ---------- 6. Hero (2 columns) ---------- */
+.hero { padding-block: var(--space); }
+.hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.eyebrow { color: var(--terracotta); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .85rem; margin-bottom: 1rem; }
+h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.05; letter-spacing: -0.035em; }
+.mark { background: linear-gradient(transparent 60%, #FFD58A 60% 92%, transparent 92%); }
+.lead { font-size: 1.2rem; color: var(--muted); max-width: 44ch; margin-top: 1.25rem; }
+.fine { font-size: .9rem; color: var(--muted); margin-top: 1rem; }
+.hero-visual { background: var(--sand); border-radius: 28px; padding: 2rem; display: grid; place-items: center; }
+.hero-visual svg { width: min(100%, 340px); }
+
+/* ---------- 7. Trust strip ---------- */
+.strip { background: var(--espresso); color: var(--cream); }
+.strip-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-block: 1.5rem; text-align: center; }
+.strip strong { color: #FFD58A; font-size: 1.25rem; }
+
+/* ---------- 8. Cards ---------- */
+.card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.75rem; }
+.card h3 { font-size: 1.25rem; margin-bottom: .5rem; }
+.card p { color: var(--muted); }
+.icon { font-size: 1.8rem; margin-bottom: 1rem; width: 3.25rem; height: 3.25rem; display: grid; place-items: center; background: var(--sand); border-radius: 12px; }
+
+/* ---------- 9. Steps ---------- */
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 2rem; margin-top: 2.5rem; }
+.num { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; background: var(--espresso); color: var(--cream); font-weight: 700; margin-bottom: 1rem; }
+.steps h3 { margin-bottom: .4rem; }
+.steps p { color: var(--muted); }
+
+/* ---------- 10. Pricing ---------- */
+.pricing { align-items: stretch; }
+.plan { display: flex; flex-direction: column; gap: 1rem; position: relative; }
+.price { font-size: 2.6rem; font-weight: 800; color: var(--espresso) !important; letter-spacing: -0.03em; }
+.price span { font-size: 1rem; font-weight: 500; color: var(--muted); }
+.plan ul { display: grid; gap: .5rem; margin-bottom: .75rem; flex: 1; }
+.plan li { padding-left: 1.5rem; position: relative; }
+.plan li::before { content: "✓"; position: absolute; left: 0; color: var(--terracotta); font-weight: 700; }
+.featured { border: 2px solid var(--terracotta); }
+.badge { align-self: flex-start; background: var(--terracotta); color: #fff !important; font-size: .8rem; font-weight: 700; padding: .2rem .75rem; border-radius: 999px; }
+
+/* ---------- 11. Testimonial ---------- */
+blockquote { margin: 0; text-align: center; }
+blockquote p { font-size: clamp(1.3rem, 3vw, 1.9rem); line-height: 1.4; font-weight: 600; letter-spacing: -0.01em; }
+blockquote footer { margin-top: 1.25rem; color: var(--muted); }
+
+/* ---------- 12. Call to action ---------- */
+.cta { background: var(--terracotta); color: #fff; padding-block: var(--space); text-align: center; }
+.cta-inner { display: grid; gap: 1rem; justify-items: center; }
+.cta p { font-size: 1.15rem; }
+
+/* ---------- 13. Footer (4 columns) ---------- */
+.site-footer { background: var(--espresso); color: #CDBFB3; padding-top: 3.5rem; }
+.footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 2rem; }
+.site-footer .logo { color: var(--cream); display: inline-block; margin-bottom: .5rem; }
+.site-footer h4 { color: var(--cream); margin-bottom: .75rem; }
+.site-footer li { margin-bottom: .4rem; }
+.site-footer a { text-decoration: none; }
+.site-footer li a:hover { color: #fff; text-decoration: underline; }
+.copyright { margin-top: 2.5rem; padding-block: 1.5rem; border-top: 1px solid #4A372C; font-size: .9rem; }
+
+/* ---------- 14. Responsive ---------- */
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-visual { order: -1; padding: 1.25rem; }
+  .hero-visual svg { width: 200px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 620px) {
+  .nav-list { display: none; }
+  .btn-row .btn { flex: 1 1 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+}
